@@ -1,6 +1,6 @@
 # Hospitalist Job Search -- Review Queue
 
-**31 new match(es) awaiting your review.**
+**32 new match(es) awaiting your review.**
 
 For each job you like, run `python -m hospitalist_job_bot approve <job_id>`, then `python -m hospitalist_job_bot apply <job_id>`.
 
@@ -732,6 +732,37 @@ nudrat.usman@gmail.com | 310-462-5922
 Dear Hiring Team at Sound Physicians - Los Angeles, CA - Sound Physicians,
 
 I am writing to express my interest in the Hospitalist - Physician position in Irvine, Orange County. I am a board-eligible/certified hospitalist with 14 years of hospital medicine experience, currently practicing at Providence Little Company of Mary, PMA Group (Torrance & San Pedro, CA), where I am also a partner in our group.
+
+- 14 years of hospital medicine experience, including open-ICU coverage, ventilator management, and hemodynamic stabilization alongside intensivists
+- Current partner in a hospitalist group at Providence -- direct experience with group operations and leadership
+- Board certified, American Board of Internal Medicine, with current Maintenance of Certification
+- Track record of stable, long-term commitment to a single health system since 2013
+
+I am relocating to the Orange County area for family reasons, and this opportunity caught my attention. I am open to full-time, part-time, or per-diem arrangements.
+
+I would welcome the chance to discuss how my experience could contribute to your hospital medicine program. My CV is attached for your review.
+
+Sincerely,
+Nudrat Usman, MD
+nudrat.usman@gmail.com | 310-462-5922
+```
+</details>
+
+## Hospitalist - Physician -- Sound Physicians - Los Angeles, CA - Sound Physicians
+- **job_id:** `e1951f1d42171e3c`
+- **score:** 90/100
+- **location:** Fullerton, Orange County
+- **employment type:** part_time
+- **source:** adzuna
+- **link:** https://www.adzuna.com/land/ad/5988642001?se=gA_0k3r38RG2ZIo1i4jiaw&utm_medium=api&utm_source=c8d12caa&v=D0E5009F0E0C5E812A68370D5C018B15F26578F5
+- **why it matched:** title matches 'Hospitalist'; location matches 'Orange County'; employment type 'part_time' matches preference
+
+<details><summary>Drafted cover letter</summary>
+
+```
+Dear Hiring Team at Sound Physicians - Los Angeles, CA - Sound Physicians,
+
+I am writing to express my interest in the Hospitalist - Physician position in Fullerton, Orange County. I am a board-eligible/certified hospitalist with 14 years of hospital medicine experience, currently practicing at Providence Little Company of Mary, PMA Group (Torrance & San Pedro, CA), where I am also a partner in our group.
 
 - 14 years of hospital medicine experience, including open-ICU coverage, ventilator management, and hemodynamic stabilization alongside intensivists
 - Current partner in a hospitalist group at Providence -- direct experience with group operations and leadership
